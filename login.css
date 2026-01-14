@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #30475e;
+  color: white;
+  padding: 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h2 {
+  font-size: 24px;
+}
+
+header nav a {
+  color: white;
+  margin-right: 30px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #75cfb8;
+}
+
+header div.sign-in-up button {
+  background-color: #75cfb8;
+  font-size: 16px;
+  font-weight: 550;
+  padding: 8px 16px;
+  border: 2px solid #000;
+  border-radius: 5px;
+  outline: none;
+  margin-left: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+header div.sign-in-up button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header div.sign-in-up button:last-child {
+  background-color: #fa9579;
+}
+
+div.popup-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  display: none;
+  z-index: 1000;
+}
+
+div.popup-container div.popup {
+  background-color: #f0f0f0;
+  width: 350px;
+  border-radius: 10px;
+  padding: 20px 25px 30px 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+div.popup-container div.popup h2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  color: #30475e;
+}
+
+div.popup-container div.popup h2 button {
+  border: none;
+  background-color: transparent;
+  outline: none;
+  font-size: 20px;
+  font-weight: 600;
+  color: #797775;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+div.popup-container div.popup h2 button:hover {
+  color: #30475e;
+}
+
+div.popup-container div.popup input {
+  width: 100%;
+  margin-bottom: 20px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid #30475e;
+  border-radius: 0;
+  padding: 8px 0;
+  font-weight: 500;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+div.popup-container div.popup input:focus {
+  border-bottom-color: #75cfb8;
+}
+
+div.popup-container div.popup button.login-btn,
+div.popup-container div.register button.register-btn {
+  font-weight: 550;
+  font-size: 15px;
+  color: white;
+  background-color: #30475e;
+  padding: 8px 20px;
+  border: none;
+  outline: none;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+div.popup-container div.popup button.login-btn:hover {
+  background-color: #3d5a75;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+div.popup-container div.register {
+  background-color: #edeef7;
+}
+
+div.popup-container div.register h2 {
+  color: #fa9579;
+}
+
+div.popup-container div.register input {
+  border-bottom-color: #fa9579;
+}
+
+div.popup-container div.register input:focus {
+  border-bottom-color: #ff7a5a;
+}
+
+div.popup-container div.register button.register-btn {
+  background-color: #fa9579;
+}
+
+div.popup-container div.register button.register-btn:hover {
+  background-color: #ff8560;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+div.user {
+  color: #30475e;
+  background-color: #75cfb8;
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+div.user a {
+  color: #30475e;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+div.user a:hover {
+  color: #1a2a3a;
+}
+
+h1 {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+  }
+
+  header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  header nav a {
+    margin: 5px 10px;
+  }
+
+  header div.sign-in-up button {
+    margin: 5px;
+  }
+
+  div.popup-container div.popup {
+    width: 90%;
+    max-width: 350px;
+  }
+}

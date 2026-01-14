@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>registration_portal</title>
+
+
+  
+
+
+
+<link rel="stylesheet" href="form_design.css">
+
+</head>
+
+
+<body>
+  <div class ="container">
+<h2>USER REGISTRATION!!!</h2>
+
+
+ <div class =  "info-box">
+  <h5>
+    please! fill correct credentials
+  </h5>
+
+ </div>
+
+ <!-- //form of USER registration_portal -->
+
+<form action="registration_validation.php"
+method="POST"
+enctype="multipart/form-data"
+>
+
+<div class = "form-group">
+<!-- label of name  -->
+
+
+<label for="name">Name : 
+  <span class = "required">*</span>
+</label>
+
+<!-- input of name  -->
+ <!-- for only alphs as in input  -->
+ <input type="text" onkeypress="return /[A-Za-z ]/.test(event.key)" 
+   
+
+ id = "name"
+ name="name"
+ placeholder="Enter Name"
+ required
+ autocomplete = "off"
+ autofocus
+ class ="jump"
+ >
+ <br>
+<br>
+
+
+
+
+ <!-- label of surname -->
+
+<label for="surname">Surname:
+  <span class="required">*</span>
+</label>
+
+
+<!-- input for surname  -->
+ <input type="text"
+ onkeypress="return /[A-Za-z ]/.test(event.key)" 
+ id = "surname"
+ name="surname"
+ placeholder="Surname"
+ autocomplete="off"
+
+ class="jump"
+ >
+<br>
+<br>
+ 
+
+
+
+<!-- label for email -->
+
+<label for="email">Email id : 
+ 
+
+  
+</label>
+
+<!-- input for mail -->
+
+<input type="email"
+id = "email"
+name = "email"
+placeholder="Email-id"
+
+class="jump"
+ 
+
+
+
+>
+<br>
+<br>
+
+
+<!-- label for contact  -->
+
+
+<label for="phone">
+phone number : 
+
+</label>
+
+<!-- input for contact  -->
+
+<input type="tel"
+ name="phone"
+  id="phone"
+  placeholder="phone number"
+  
+  class="jump"
+  onkeypress="return /[0-9]/.test(event.key)"
+
+  >
+
+
+
+<br>
+<br>
+
+<!-- input for resume -->
+<label for="file"> <strong> Resume in .pdf</strong>
+  <span class ="required">(max5MB)*</span>
+</label>
+<input type="file"
+id = "file"
+name="file"
+accept=".pdf"
+placeholder="upload resume.pdf">
+
+
+<br>
+<br>
+
+<!-- button -->
+ 
+<div class="form-button">
+
+
+<label for="button">click for submition</label>
+
+<button type="submit"><strong>SUBMIT</strong></button>
+<br>
+<br>
+<label for="button">  Reset your data !!!</label>
+<button type = "reset"><strong>RESET</strong></button>
+
+</div>
+
+
+
+</form>
+</div>
+
+
+<script>
+  document.querySelectorAll('.jump').forEach((input, index, arr) => {
+    input.addEventListener('keydown', function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        if (arr[index + 1]) arr[index + 1].focus();
+      }
+    });
+  });
+
+
+  
+</script>
+
+  
+</body>
+</html>
